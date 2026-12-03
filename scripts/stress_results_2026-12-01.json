@@ -1,0 +1,107 @@
+{
+  "seed": 20261201,
+  "attempts": 3000,
+  "python": "3.14.7",
+  "scipy": "1.18.0",
+  "networkx": "3.6.1",
+  "source_sha256": "90c44189ed63f786a0aac1003b9baa41d4b96ebdfc8d48c3d966d21b7eee00a5",
+  "exhaustive": {
+    "checked": 2996,
+    "optimal": 2278,
+    "multi_solve_cases": 1524,
+    "cases_with_zero_population": 669,
+    "proven_infeasible": 718,
+    "skipped_input_imbalance": 4,
+    "seconds": 28.523817208013497
+  },
+  "grids": [
+    {
+      "nodes": 144,
+      "districts": 3,
+      "time_limit": 5,
+      "shell": 109,
+      "swaps": 1,
+      "status": "optimal",
+      "population_moved": 2,
+      "changed_nodes": 2,
+      "solver_calls": 5,
+      "connectivity_cuts": 14,
+      "seconds": 0.033373417012626305
+    },
+    {
+      "nodes": 400,
+      "districts": 4,
+      "time_limit": 5,
+      "shell": 260,
+      "swaps": 1,
+      "status": "optimal",
+      "population_moved": 2,
+      "changed_nodes": 2,
+      "solver_calls": 6,
+      "connectivity_cuts": 18,
+      "seconds": 0.11586208301014267
+    },
+    {
+      "nodes": 1024,
+      "districts": 4,
+      "time_limit": 5,
+      "shell": 406,
+      "swaps": 1,
+      "status": "optimal",
+      "population_moved": 2,
+      "changed_nodes": 2,
+      "solver_calls": 3,
+      "connectivity_cuts": 6,
+      "seconds": 0.12757095901179127
+    },
+    {
+      "nodes": 1024,
+      "districts": 8,
+      "time_limit": 5,
+      "shell": 904,
+      "swaps": 1,
+      "status": "optimal",
+      "population_moved": 2,
+      "changed_nodes": 2,
+      "solver_calls": 3,
+      "connectivity_cuts": 6,
+      "seconds": 0.9168322080222424
+    },
+    {
+      "nodes": 400,
+      "districts": 4,
+      "time_limit": 5,
+      "shell": 300,
+      "swaps": 12,
+      "status": "optimal",
+      "population_moved": 13,
+      "changed_nodes": 13,
+      "solver_calls": 9,
+      "connectivity_cuts": 118,
+      "seconds": 0.26588212500791997
+    },
+    {
+      "nodes": 400,
+      "districts": 4,
+      "time_limit": 5,
+      "shell": 379,
+      "swaps": 50,
+      "status": "exhausted",
+      "detail": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+      "seconds": 5.030464292009128
+    },
+    {
+      "nodes": 784,
+      "districts": 28,
+      "time_limit": 5,
+      "shell": 756,
+      "swaps": 1,
+      "status": "optimal",
+      "population_moved": 2,
+      "changed_nodes": 2,
+      "solver_calls": 2,
+      "connectivity_cuts": 4,
+      "seconds": 0.8115840420068707
+    }
+  ]
+}
