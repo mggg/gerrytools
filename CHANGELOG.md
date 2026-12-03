@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Experimental `gerrytools.plan_repair` proposal for opt-in MILP repair of
+  disconnected initial assignments on a supplied graph. The prototype retains
+  population bounds and minimizes reassigned population within a configurable
+  border region. Package placement, API, and formulation are seeking feedback.
+
 ## [2.0.3] - 2026-11-25
 
 ### Added

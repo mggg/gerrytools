@@ -71,6 +71,7 @@ Supporting modules
 
    Data <api/data>
    Plan comparison <api/plan_comparison>
+   Plan repair (experimental) <api/plan_repair>
    Scoring <api/scoring>
    Plotting <api/plotting>
    MGRP <api/mgrp>
